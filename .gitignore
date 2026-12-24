@@ -1,0 +1,14 @@
+/out/
+/bin/
+/build/
+/target/
+*.class
+*.jar
+.settings/
+.classpath
+.project
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
